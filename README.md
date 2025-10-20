@@ -1,11 +1,20 @@
-## Screenshots
+# 🧠 TP2 - Programmation C++
 
-Voici quelques captures d'écran de l'application :
+Ce projet contient les exercices du TP2 en C++.
 
-![Accueil](images/1.png)
-![Dashboard](images/## Screenshots
+## 📸 Captures d’écran
 
-Voici quelques captures d'écran de l'application :
+Voici les résultats d’exécution :
 
-![Association-Etudiant-Filiere](images/Association-Etudiant-Filiere.png)
-![Gestion-etudiant](images/Gestion-etudiant.png)
+Exercice 1 :
+![Exécution 1](images/Association-Etudiant-Filiere.JPG)
+
+Exercice 2 :
+![Exécution 2](images/Gestion-etudiant.JPG)
+
+---
+
+## ⚙ Compilation
+```bash
+g++ main.cpp -o main
+./main
